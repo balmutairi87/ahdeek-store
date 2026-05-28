@@ -80,11 +80,11 @@ export default function Home() {
           {/* الشعار */}
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-full bg-secondary/20 border border-secondary/40 flex items-center justify-center text-secondary font-bold text-xl poetic-title shadow-inner">
-              خ
+              أ
             </div>
             <div className="flex flex-col text-right">
-              <h1 className="text-xl font-bold text-foreground tracking-wide poetic-title">متجر خِفّة</h1>
-              <p className="text-[10px] text-foreground/50 font-medium">والروح بـزيارتكَ تخِفّ 🤎</p>
+              <h1 className="text-xl font-bold text-foreground tracking-wide poetic-title">متجر أهديك</h1>
+              <p className="text-[10px] text-foreground/50 font-medium">والروح بـإهدائكَ تخِفّ 🤎</p>
             </div>
           </div>
 
@@ -128,7 +128,7 @@ export default function Home() {
         <div className="absolute inset-0 z-0">
           <img 
             src="https://d2xsxph8kpxj0f.cloudfront.net/89404368/nUDvUSV7PuKckNcS4Zhkxa/khifah_hero-N6KnaRwRTkiwaAAvQAQhvU.webp" 
-            alt="خلفية عتيقة لمتجر خفة" 
+            alt="خلفية عتيقة لمتجر أهديك" 
             className="w-full h-full object-cover opacity-35"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent"></div>
@@ -165,7 +165,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* قسم مميزات متجر خفة (Value Proposition) */}
+      {/* قسم مميزات متجر أهديك (Value Proposition) */}
       <section className="py-12 bg-card/30 border-b border-border/40 px-4 md:px-8">
         <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
           
@@ -209,7 +209,7 @@ export default function Home() {
         
         {/* عنوان القسم */}
         <div className="text-center space-y-3">
-          <h3 className="text-3xl md:text-4xl font-bold poetic-title text-foreground tracking-wide">روائع خِفّة الشاعريّة</h3>
+          <h3 className="text-3xl md:text-4xl font-bold poetic-title text-foreground tracking-wide">روائع أهديك الشاعريّة</h3>
           <p className="text-xs md:text-sm text-foreground/60 max-w-lg mx-auto leading-relaxed">
             تصفح أقسامنا الدافئة واختر الطريقة الأجمل لتعبر بها عما يختلج في صدرك لمن تحب.
           </p>
@@ -342,7 +342,7 @@ export default function Home() {
                 </div>
                 <div className="pt-3 border-t border-border/20 flex items-center gap-1.5 text-[10px] text-secondary font-semibold">
                   <Check className="w-3.5 h-3.5 text-secondary" />
-                  <span>عميل متجر خفة مؤكد</span>
+                  <span>عميل متجر أهديك مؤكد</span>
                 </div>
               </div>
             ))}
@@ -356,9 +356,9 @@ export default function Home() {
         <div className="w-16 h-16 rounded-full bg-secondary/15 border border-secondary/30 flex items-center justify-center text-secondary mx-auto shadow-inner">
           <BookOpen className="w-8 h-8" />
         </div>
-        <h3 className="text-3xl font-bold poetic-title text-foreground">قصة خِفّة.. كيف بدأت؟</h3>
+        <h3 className="text-3xl font-bold poetic-title text-foreground">قصة أهديك.. كيف بدأت؟</h3>
         <p className="text-sm md:text-base text-foreground/80 leading-relaxed max-w-2xl mx-auto">
-          انطلق متجر خفة ليكون الملاذ الآمن والوسيط الشاعري لكل قلب يود أن يعبر عن مشاعره الصادقة بأسلوب أدبي رفيع وعميق. نحن لا نبيع مجرد كتب أو رسائل، بل نصنع جسوراً من الكلمات واللحن والجمال الكلاسيكي العتيق لتسترجعوا بها خفة الروح مع من تحبون وتخلدوا ذكرياتكم بأرقى طريقة ممكنة.
+          انطلق متجر أهديك ليكون الملاذ الآمن والوسيط الشاعري لكل قلب يود أن يعبر عن مشاعره الصادقة بأسلوب أدبي رفيع وعميق. نحن لا نبيع مجرد كتب أو رسائل, بل نصنع جسوراً من الكلمات واللحن والجمال الكلاسيكي العتيق لتسترجعوا بها خفة الروح مع من تحبون وتخلدوا ذكرياتكم بأرقى طريقة ممكنة.
         </p>
         <div className="pt-4 flex justify-center gap-6 text-foreground/50 text-xs">
           <div className="flex items-center gap-1">
@@ -384,12 +384,12 @@ export default function Home() {
           <div className="space-y-4">
             <div className="flex items-center gap-3">
               <div className="w-9 h-9 rounded-full bg-secondary/20 border border-secondary/40 flex items-center justify-center text-secondary font-bold text-lg poetic-title">
-                خ
+                أ
               </div>
-              <h4 className="font-bold text-lg poetic-title text-foreground">متجر خِفّة</h4>
+              <h4 className="font-bold text-lg poetic-title text-foreground">متجر أهديك</h4>
             </div>
             <p className="text-xs text-foreground/60 leading-relaxed">
-              مستعد تسترجع خفة روحك مع من تحب؟ نحن هنا لنصيغ لك المشاعر ونخلدها في كتب ورسائل عتيقة.
+              مستعد تسترجع خفة روحك مع من تحب؟ نحن هنا لنصيغ لك المشاعر ونخلدها في كتب ورسائل عتيقة عبر متجر أهديك.
             </p>
             <div className="flex items-center gap-3 pt-2">
               <a href="https://www.instagram.com/khif.fah" target="_blank" rel="noreferrer" className="text-foreground/40 hover:text-secondary transition-colors" title="انستقرام خفة">
@@ -437,7 +437,7 @@ export default function Home() {
           <div className="space-y-4">
             <h5 className="font-bold text-sm text-foreground">استرجع خفتك</h5>
             <div className="bg-background/40 border border-border/40 rounded-xl p-4 text-xs text-foreground/70 leading-relaxed">
-              "والروح بـزيارتكَ تخِفّ، فاجعل من تحب يشعر بخفة روحه بكلماتك وهديتك الدافئة."
+              "والروح بـإهدائكَ تخِفّ، فاجعل من تحب يشعر بخفة روحه بكلماتك وهديتك الدافئة."
             </div>
           </div>
 
@@ -445,8 +445,8 @@ export default function Home() {
 
         {/* الحقوق والتوثيق */}
         <div className="max-w-7xl mx-auto pt-8 mt-8 border-t border-border/40 text-center text-xs text-foreground/40 flex flex-col sm:flex-row justify-between items-center gap-4">
-          <p>© 2026 متجر خِفّة. جميع الحقوق محفوظة.</p>
-          <p>تم التطوير والمحاكاة الفنية بكل حب لمتجر خفة الشاعري 🤎</p>
+          <p>© 2026 متجر أهديك. جميع الحقوق محفوظة.</p>
+          <p>تم التطوير والمحاكاة الفنية بكل حب لمتجر أهديك الشاعري 🤎</p>
         </div>
       </footer>
 

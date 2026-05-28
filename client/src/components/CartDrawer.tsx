@@ -27,7 +27,7 @@ export default function CartDrawer({ isOpen, onClose, cartItems, onRemoveItem, o
     if (cartItems.length === 0) return;
 
     // صياغة رسالة الطلب النهائية بأسلوب شاعري ومنسق للغاية
-    let messageText = `مرحباً متجر خِفّة 🤎\n\nأود إتمام طلب السلة الشرائية الخاص بي:\n`;
+    let messageText = `مرحباً متجر أهديك 🤎\n\nأود إتمام طلب السلة الشرائية الخاص بي:\n`;
     
     cartItems.forEach((item, idx) => {
       messageText += `\n*${idx + 1}. ${item.product.name}*\n`;

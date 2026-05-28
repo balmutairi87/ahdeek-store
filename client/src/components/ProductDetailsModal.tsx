@@ -66,11 +66,11 @@ export default function ProductDetailsModal({ product, isOpen, onClose, onAddToC
       .join('\n');
     
     const message = encodeURIComponent(
-      `مرحباً متجر خِفّة 🤎\n\nأود طلب المنتج التالي:\n*${product.name}*\n\nالكمية: ${quantity}\nالسعر الإجمالي: ${(product.price * quantity).toFixed(2)} $\n\n${optionsText ? `الخيارات المحددة:\n${optionsText}\n` : ''}${notes ? `ملاحظات وتفاصيل مخصصة:\n"${notes}"\n` : ''}\nأريد استرجاع خفة روحي مع من أحب ✨`
+      `مرحباً متجر أهديك 🤎\n\nأود طلب المنتج التالي:\n*${product.name}*\n\nالكمية: ${quantity}\nالسعر الإجمالي: ${(product.price * quantity).toFixed(2)} $\n\n${optionsText ? `الخيارات المحددة:\n${optionsText}\n` : ''}${notes ? `ملاحظات وتفاصيل مخصصة:\n"${notes}"\n` : ''}\nأريد استرجاع خفة روحي مع من أحب ✨`
     );
     
     window.open(`https://wa.me/966590741436?text=${message}`, '_blank');
-    toast.info('جاري توجيهك إلى واتساب لإتمام الطلب مع فريق خفة...');
+    toast.info('جاري توجيهك إلى واتساب لإتمام الطلب مع فريق أهديك...');
   };
 
   return (
@@ -184,7 +184,7 @@ export default function ProductDetailsModal({ product, isOpen, onClose, onAddToC
                 />
                 <p className="text-[10px] text-foreground/50 flex items-center gap-1">
                   <AlertCircle className="w-3 h-3 text-secondary shrink-0" />
-                  <span>فريق خفة سيقوم بصياغة المشاعر بأسلوب أدبي بليغ بناءً على ما تدونه هنا.</span>
+                  <span>فريق أهديك سيقوم بصياغة المشاعر بأسلوب أدبي بليغ بناءً على ما تدونه هنا.</span>
                 </p>
               </div>
             </div>
